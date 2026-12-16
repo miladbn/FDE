@@ -1,0 +1,16 @@
+# Run the production build locally:  docker compose up --build   →  http://localhost:3001
+services:
+  app:
+    build: .
+    ports:
+      - "3001:3001"
+    environment:
+      # Optional: enable the AI tutor and error tracking.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      SENTRY_DSN: ${SENTRY_DSN:-}
+    volumes:
+      - fde-data:/data
+    restart: unless-stopped
+
+volumes:
+  fde-data:

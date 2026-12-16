@@ -1,0 +1,14 @@
+{
+  "name": "FDE 90-Day Learning Path",
+  "short_name": "FDE 90",
+  "description": "Step-by-step 90-day plan to become a Forward Deployed Engineer, with lessons for every day.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#16211d",
+  "theme_color": "#16211d",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
