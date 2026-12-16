@@ -25,7 +25,7 @@ export default function Activity({ activity }: { activity: Record<string, number
   return (
     <section className="activity">
       <div className="streaks">
-        <div><span className="big">{current}</span><span className="lbl">day streak{current === 1 ? '' : 's'} {current > 0 ? '🔥' : ''}</span></div>
+        <div><span className="big">{current}</span><span className="lbl">day streak {current > 0 ? '🔥' : ''}</span></div>
         <div><span className="big">{longest}</span><span className="lbl">longest streak</span></div>
         <div><span className="big">{activeDays}</span><span className="lbl">days studied</span></div>
       </div>
