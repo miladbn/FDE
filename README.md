@@ -37,7 +37,7 @@ The app is one Docker container: the Node server serves both the API and the bui
 
 1. In Railway: **New Project → Deploy from GitHub repo**, and pick this repo. Railway finds the `Dockerfile` and `railway.json`.
 2. Open the service and choose **Settings → Volumes → Add volume**. Set the mount path to `/data`.
-3. Under **Variables**, add `ANTHROPIC_API_KEY` to turn on the tutor, and `SENTRY_DSN` if you use Sentry. Railway sets `PORT` itself.
+3. Under **Variables**, add `RAILWAY_RUN_UID=0`. Railway mounts volumes as root, and without this the app can't write its database. Add `ANTHROPIC_API_KEY` to turn on the tutor, and `SENTRY_DSN` if you use Sentry. Railway sets `PORT` itself.
 4. Under **Settings → Networking**, choose **Generate Domain**. Railway checks `/api/health` before switching traffic to a new deploy.
 
 Every push to `main` redeploys. In Railway's service settings, turn on **Wait for CI** so it deploys only after the GitHub Actions checks pass.

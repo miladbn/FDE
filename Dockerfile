@@ -18,10 +18,10 @@ COPY --from=build /app/node_modules ./node_modules
 COPY --from=build /app/server ./server
 COPY --from=build /app/dist ./dist
 COPY --from=build /app/src/data/plan.json ./src/data/plan.json
-# The SQLite database lives on a mounted volume so it survives redeploys.
+# The SQLite database lives in /data. Mount a volume there so it survives redeploys
+# (a Railway volume, or the named volume in docker-compose.yml). No VOLUME line: Railway rejects it.
 RUN mkdir -p /data && chown node:node /data
 USER node
-VOLUME /data
 EXPOSE 3001
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s \
   CMD wget -qO- "http://127.0.0.1:${PORT}/api/health" > /dev/null || exit 1
