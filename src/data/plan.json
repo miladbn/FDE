@@ -193,7 +193,13 @@
    "type": "Review",
    "resource": null,
    "deliverable": "README + LinkedIn post",
-   "videos": [],
+   "videos": [
+    {
+     "id": "fDJNt67xdvQ",
+     "title": "How To Write A README People Actually Read",
+     "channel": "OrcDev"
+    }
+   ],
    "search": "how to write a good readme github"
   },
   {
@@ -243,7 +249,18 @@
    "type": "Build",
    "resource": "PostgreSQL docs: Constraints",
    "deliverable": "schema.sql + ER diagram",
-   "videos": [],
+   "videos": [
+    {
+     "id": "Vea8Fufn2zU",
+     "title": "ER Diagrams Explained (Design a Database Like an Engineer)",
+     "channel": "Generalist Programmer"
+    },
+    {
+     "id": "hktyW5Lp0Vo",
+     "title": "Entity Relationship Diagram (ERD) Tutorial - Part 2: Primary keys, foreign keys, and bridge tables",
+     "channel": "Lucid Software"
+    }
+   ],
    "search": "database schema design primary foreign keys constraints"
   },
   {
@@ -427,7 +444,13 @@
    "type": "Build",
    "resource": "HubSpot developer docs",
    "deliverable": "P1 skeleton",
-   "videos": [],
+   "videos": [
+    {
+     "id": "p8Ov-egc8hU",
+     "title": "NodeJS Hubspot API Basics (Owners & Deals API)",
+     "channel": "optikalefx"
+    }
+   ],
    "search": "hubspot api node integration"
   },
   {
@@ -438,7 +461,13 @@
    "type": "Build",
    "resource": null,
    "deliverable": "P1 working locally",
-   "videos": [],
+   "videos": [
+    {
+     "id": "T-3SdQUauYs",
+     "title": "NextJS app router is amazing! Learn the new NextJS in this 1.5 hour crash course.",
+     "channel": "Devistry"
+    }
+   ],
    "search": "next.js dashboard tutorial"
   },
   {
@@ -551,7 +580,13 @@
    "type": "Review",
    "resource": "Loom",
    "deliverable": "P1 published",
-   "videos": [],
+   "videos": [
+    {
+     "id": "bfjO6raGa-I",
+     "title": "How to record software demo videos for your website",
+     "channel": "AdLineaMarketing"
+    }
+   ],
    "search": "loom demo video software project"
   },
   {
@@ -669,7 +704,13 @@
    "type": "Build",
    "resource": null,
    "deliverable": "Demo + LinkedIn post",
-   "videos": [],
+   "videos": [
+    {
+     "id": "zOEq7F3HjEU",
+     "title": "Agentic Text-to-SQL From Scratch: Convert Natural Language to SQL Queries | From Scratch.",
+     "channel": "Learn with Vichu"
+    }
+   ],
    "search": "text to sql llm guardrails"
   },
   {
@@ -770,7 +811,13 @@
    "type": "Learn",
    "resource": "Chip Huyen – AI Engineering ch.6",
    "deliverable": "failure-modes.md",
-   "videos": [],
+   "videos": [
+    {
+     "id": "8wTTl7DZtpk",
+     "title": "Seven RAG Failures and How to Solve Them",
+     "channel": "Label Studio"
+    }
+   ],
    "search": "rag failure modes"
   },
   {
@@ -781,7 +828,13 @@
    "type": "Build",
    "resource": null,
    "deliverable": "RAG demo live",
-   "videos": [],
+   "videos": [
+    {
+     "id": "j0d68suEaS4",
+     "title": "Why RAG Fails in Production — And How To Actually Fix It",
+     "channel": "CodeRash with Gaurav 🚀"
+    }
+   ],
    "search": "deploy rag app"
   },
   {
@@ -814,7 +867,13 @@
    "type": "Build",
    "resource": null,
    "deliverable": "brief.md",
-   "videos": [],
+   "videos": [
+    {
+     "id": "jdSFQG7dyrk",
+     "title": "How to Write a Great PRD (Step-by-Step Tutorial with Template & Examples) | ClickUp",
+     "channel": "ClickUp"
+    }
+   ],
    "search": "product brief one pager"
   },
   {
@@ -825,7 +884,13 @@
    "type": "Build",
    "resource": "docs.claude.com: vision",
    "deliverable": "Extraction working",
-   "videos": [],
+   "videos": [
+    {
+     "id": "1HzcI7-MhHY",
+     "title": "Extract data from INVOICE using Gemini Pro | Information Extraction from Image | Karndeep Singh",
+     "channel": "Karndeep Singh"
+    }
+   ],
    "search": "claude vision document extraction"
   },
   {
@@ -836,7 +901,13 @@
    "type": "Build",
    "resource": null,
    "deliverable": "Decision engine",
-   "videos": [],
+   "videos": [
+    {
+     "id": "YCFGjLjNOyw",
+     "title": "Human-in-the-Loop (HITL) for AI Agents: Patterns and Best Practices",
+     "channel": "Temporal"
+    }
+   ],
    "search": "kyc risk rules human in the loop llm"
   },
   {
@@ -869,7 +940,18 @@
    "type": "Practice",
    "resource": null,
    "deliverable": "Improved score",
-   "videos": [],
+   "videos": [
+    {
+     "id": "qH1dZ8JLLdU",
+     "title": "Intro To Error Analysis: Creating Custom Data Annotation Apps (4k version)",
+     "channel": "Hamel Husain"
+    },
+    {
+     "id": "ZEvXvyY17Ys",
+     "title": "LLM Eval Office Hours #3: The Importance Of Starting With Error Analysis",
+     "channel": "Hamel Husain"
+    }
+   ],
    "search": "prompt iteration evals error analysis"
   },
   {
@@ -880,7 +962,13 @@
    "type": "Build",
    "resource": null,
    "deliverable": "P2 v1",
-   "videos": [],
+   "videos": [
+    {
+     "id": "jQqbVzkyUtQ",
+     "title": "Create Admin Dashboard In React, ShadCN UI & Tailwindcss [Source-Code]",
+     "channel": "CTRL ALT News"
+    }
+   ],
    "search": "react admin dashboard design"
   },
   {
@@ -952,7 +1040,13 @@
    "type": "Build",
    "resource": null,
    "deliverable": "P3 scope",
-   "videos": [],
+   "videos": [
+    {
+     "id": "NsVnUz7sp_Y",
+     "title": "Building an Agent to Query a SQL Database and Analyze Data",
+     "channel": "LangChain"
+    }
+   ],
    "search": "ai agent company data demo"
   },
   {
@@ -963,7 +1057,13 @@
    "type": "Build",
    "resource": null,
    "deliverable": "Sources connected",
-   "videos": [],
+   "videos": [
+    {
+     "id": "Ei26fiBkFkQ",
+     "title": "How to use AI Agents (LLMs)  with RAG in order to query your SQL database | Building a FREE APP",
+     "channel": "Yiannis Pitsillides"
+    }
+   ],
    "search": "mcp rag agent multiple data sources"
   },
   {
@@ -974,7 +1074,13 @@
    "type": "Build",
    "resource": null,
    "deliverable": "P3 working",
-   "videos": [],
+   "videos": [
+    {
+     "id": "UwjScniVGlw",
+     "title": "Role-Based Access Control (RBAC) explained with a Real Node.js Example",
+     "channel": "Akilesh Rao"
+    }
+   ],
    "search": "role based access control llm agent"
   },
   {
@@ -985,7 +1091,18 @@
    "type": "Review",
    "resource": null,
    "deliverable": "P3 scores + review",
-   "videos": [],
+   "videos": [
+    {
+     "id": "rwxcoEglXA4",
+     "title": "AI Agent Evaluation Crash Course: Evaluate & Improve AI Agents for Production 🚀",
+     "channel": "DSwithBappy"
+    },
+    {
+     "id": "k-mXe4_W2lk",
+     "title": "LLM Evals: How to Test AI Agents, explained on one whiteboard",
+     "channel": "AI Agents Drawn"
+    }
+   ],
    "search": "evaluate ai agents"
   },
   {
@@ -996,7 +1113,13 @@
    "type": "Build",
    "resource": null,
    "deliverable": "P3 live",
-   "videos": [],
+   "videos": [
+    {
+     "id": "CtvPiU3bSs4",
+     "title": "How to deploy Next js app on Vercel Full Guide 2026",
+     "channel": "How To Solve Pro"
+    }
+   ],
    "search": "deploy next.js app vercel"
   },
   {
@@ -1029,7 +1152,13 @@
    "type": "Career",
    "resource": null,
    "deliverable": "Case study 1",
-   "videos": [],
+   "videos": [
+    {
+     "id": "er1hK-a7pQA",
+     "title": "Taking Your Portfolio Case Studies to the Next Level",
+     "channel": "Aquent Gymnasium"
+    }
+   ],
    "search": "software engineering case study portfolio"
   },
   {
@@ -1040,7 +1169,13 @@
    "type": "Career",
    "resource": null,
    "deliverable": "Case study 2",
-   "videos": [],
+   "videos": [
+    {
+     "id": "jt1WroGHvBs",
+     "title": "Creating a UX Design Portfolio Case Study",
+     "channel": "NNgroup"
+    }
+   ],
    "search": "how to write a technical case study"
   },
   {
@@ -1051,7 +1186,13 @@
    "type": "Career",
    "resource": null,
    "deliverable": "Case study 3",
-   "videos": [],
+   "videos": [
+    {
+     "id": "9ZSSxDYt5R8",
+     "title": "Explaining Complex Technical Concepts to Non-Technical Audiences - My Approach",
+     "channel": "The Human + AI Lab"
+    }
+   ],
    "search": "portfolio case study developer"
   },
   {
@@ -1181,7 +1322,18 @@
    "type": "Practice",
    "resource": null,
    "deliverable": "2 written solutions",
-   "videos": [],
+   "videos": [
+    {
+     "id": "qMuLpukgbfk",
+     "title": "Consulting Case Interview - How to Structure Any Problem in 60 Seconds | Frameworks aren't enough",
+     "channel": "Soumi Datta"
+    },
+    {
+     "id": "i5Jr_MfTDgA",
+     "title": "How to use Issue Tree for problem solving",
+     "channel": "BusinessFocus CostDownBoostProfit"
+    }
+   ],
    "search": "problem decomposition interview"
   },
   {
@@ -1226,7 +1378,13 @@
    "type": "Practice",
    "resource": null,
    "deliverable": "scoping-doc.md",
-   "videos": [],
+   "videos": [
+    {
+     "id": "ESkbp5wDp1A",
+     "title": "Writing a Project Scope Statement in 10 Minutes! (FREE Template!)",
+     "channel": "Alvin the PM - Become a Certified Project Manager"
+    }
+   ],
    "search": "project scoping document"
   },
   {
@@ -1237,7 +1395,13 @@
    "type": "Career",
    "resource": "LinkedIn",
    "deliverable": "5 apps + 3 messages",
-   "videos": [],
+   "videos": [
+    {
+     "id": "GdopFUsm7xE",
+     "title": "How To Reach Out To People On LinkedIn (LinkedIn Cold Messaging Tips)",
+     "channel": "Brittany Hayles Career Coach"
+    }
+   ],
    "search": "linkedin cold message informational interview"
   },
   {
@@ -1287,7 +1451,13 @@
    "type": "Practice",
    "resource": null,
    "deliverable": "Solutions",
-   "videos": [],
+   "videos": [
+    {
+     "id": "Q4C3ZRJLnac",
+     "title": "How to Solve ANY Coding Interview Question in 6 Steps",
+     "channel": "Anthony D. Mays"
+    }
+   ],
    "search": "timed coding practice api data transform"
   },
   {
@@ -1298,7 +1468,13 @@
    "type": "Career",
    "resource": null,
    "deliverable": "Funnel tracker",
-   "videos": [],
+   "videos": [
+    {
+     "id": "YgSGtDlSTjY",
+     "title": "How to Track Your Job Applications (Job Application Tracker)",
+     "channel": "Teal"
+    }
+   ],
    "search": "job search tracker"
   },
   {
@@ -1326,7 +1502,18 @@
    "type": "Practice",
    "resource": null,
    "deliverable": "Take-home repo",
-   "videos": [],
+   "videos": [
+    {
+     "id": "RXdPD1L4mCA",
+     "title": "Take Home Coding Test Tips & Tricks - Types of Technical Interviews",
+     "channel": "A Dev' Story"
+    },
+    {
+     "id": "rzzN7F07wLk",
+     "title": "Technical Take Home Assignment Job Interview  Mistakes To Avoid",
+     "channel": "TechSkiMastery"
+    }
+   ],
    "search": "take home coding assignment tips"
   },
   {
@@ -1337,7 +1524,13 @@
    "type": "Career",
    "resource": null,
    "deliverable": "5 applications",
-   "videos": [],
+   "videos": [
+    {
+     "id": "wwtx_Vp-uuU",
+     "title": "What To Say In Your Follow Up Email So You Get Noticed!",
+     "channel": "Career Growth With Lucy"
+    }
+   ],
    "search": "job application follow up email"
   },
   {
@@ -1348,7 +1541,18 @@
    "type": "Practice",
    "resource": null,
    "deliverable": "Postmortem note",
-   "videos": [],
+   "videos": [
+    {
+     "id": "AmHYfEW7CCg",
+     "title": "3AM Observability Crash Course (A True Story)",
+     "channel": "pouria"
+    },
+    {
+     "id": "Wv4loyVa048",
+     "title": "Incident Postmortems: Creating a Blameless SRE Culture | Blameless Retrospectives",
+     "channel": "Simple Thinker"
+    }
+   ],
    "search": "debugging production from logs"
   },
   {
@@ -1376,7 +1580,13 @@
    "type": "Build",
    "resource": "Company docs",
    "deliverable": "2 demos",
-   "videos": [],
+   "videos": [
+    {
+     "id": "HLh_AACcBs0",
+     "title": "7 Easy Ways to Research a Company for a Job Interview",
+     "channel": "Don Georgevich"
+    }
+   ],
    "search": "build product demo for interview"
   },
   {
@@ -1387,7 +1597,13 @@
    "type": "Career",
    "resource": null,
    "deliverable": "5 applications",
-   "videos": [],
+   "videos": [
+    {
+     "id": "oyrwDSQKmX8",
+     "title": "How to Get a Software Engineer Job (tips from a hiring manager)",
+     "channel": "Ann Undefined"
+    }
+   ],
    "search": "job applications strategy"
   },
   {
@@ -1403,6 +1619,11 @@
      "id": "AD-EmZ3v6-g",
      "title": "This Is How Forward Deployed Engineering Is Actually Done",
      "channel": "AI LABS"
+    },
+    {
+     "id": "pGK2EuLXL7A",
+     "title": "Explaining Technical Information to Non-Technical People",
+     "channel": "Engineer Man"
     }
    ],
    "search": "explain rag to non technical"
@@ -1415,7 +1636,18 @@
    "type": "Career",
    "resource": "Official government visa sites",
    "deliverable": "Notes + numbers",
-   "videos": [],
+   "videos": [
+    {
+     "id": "F4WICR4J7nI",
+     "title": "Explainer video: How do I get the EU Blue Card?",
+     "channel": "Make it in Germany"
+    },
+    {
+     "id": "cbngWLr7BC4",
+     "title": "How to Negotiate a Big Tech Offer as a Software Engineer - with @RahulPandeyrkp",
+     "channel": "The Pragmatic Engineer"
+    }
+   ],
    "search": "eu blue card uk skilled worker visa software engineer"
   },
   {
@@ -1426,7 +1658,13 @@
    "type": "Career",
    "resource": null,
    "deliverable": "5 applications",
-   "videos": [],
+   "videos": [
+    {
+     "id": "Q768B95Q4Os",
+     "title": "HOW OFTEN DO I FOLLOW UP AFTER AN INTERVIEW?",
+     "channel": "Sonal Bahl - Career Strategist"
+    }
+   ],
    "search": "interview scheduling follow ups"
   },
   {
@@ -1442,6 +1680,11 @@
      "id": "M9XEDkFhryQ",
      "title": "System Design: What Interviewers Actually Want to See",
      "channel": "Coding Elf"
+    },
+    {
+     "id": "c3TE7h9gA4g",
+     "title": "Senior FAANG Engineer Behavioral Mock Interview | With Analysis",
+     "channel": "Aced (formerly Exponent)"
     }
    ],
    "search": "mock interview full loop software engineer"
@@ -1454,7 +1697,13 @@
    "type": "Practice",
    "resource": null,
    "deliverable": "Updates",
-   "videos": [],
+   "videos": [
+    {
+     "id": "UFQ_BI3IRfk",
+     "title": "What to Do If Your Interview Didn’t Go Well | Indeed",
+     "channel": "Indeed"
+    }
+   ],
    "search": "interview feedback improvement"
   },
   {
@@ -1465,7 +1714,13 @@
    "type": "Review",
    "resource": null,
    "deliverable": "Retro + post",
-   "videos": [],
+   "videos": [
+    {
+     "id": "C7BwaL1wkCs",
+     "title": "How To Review Your Quarterly Goals",
+     "channel": "Kimberly Ann Jimenez"
+    }
+   ],
    "search": "90 day retrospective plan"
   }
  ]

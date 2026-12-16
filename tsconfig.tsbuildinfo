@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/data.ts","./src/main.tsx","./src/usestoredstate.ts","./vite.config.ts"],"version":"5.8.3"}
+{"root":["./src/app.tsx","./src/authscreen.tsx","./src/api.ts","./src/data.ts","./src/main.tsx","./vite.config.ts"],"version":"5.8.3"}

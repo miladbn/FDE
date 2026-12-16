@@ -1,19 +1,111 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   DAYS, DEFAULT_START, MONTHS, TOTAL_HOURS, TYPE_COLORS, WEEKS, WEEK_GOALS,
   addDays, dayIndexForToday, fmtDate, ytSearch, ytThumb, ytWatch,
   type Day, type TaskType,
 } from './data'
-import { useStoredState } from './useStoredState'
+import { ApiError, api, clearLegacyProgress, readLegacyProgress, type Progress } from './api'
+import AuthScreen from './AuthScreen'
 
 const TYPES: TaskType[] = ['Learn', 'Build', 'Practice', 'Career', 'Review']
 
+type Session = { username: string; progress: Progress }
+
+/** Checks who is logged in, then shows either the login screen or that user's planner. */
 export default function App() {
-  const [startDate, setStartDate] = useStoredState('fde.start', DEFAULT_START)
-  const [done, setDone] = useStoredState<Record<number, boolean>>('fde.done', {})
-  const [watched, setWatched] = useStoredState<Record<string, boolean>>('fde.watched', {})
-  const [notes, setNotes] = useStoredState<Record<number, string>>('fde.notes', {})
+  const [session, setSession] = useState<Session | null | 'loading'>('loading')
+  const [loadError, setLoadError] = useState('')
+
+  const loadUser = async (username: string) => {
+    try {
+      const progress = await api.getProgress()
+      setSession({ username, progress })
+    } catch (err) {
+      if (err instanceof ApiError && err.status === 401) setSession(null)
+      else setLoadError('Could not reach the server. Is it running? (npm run dev)')
+    }
+  }
+
+  useEffect(() => {
+    api.me()
+      .then((me) => loadUser(me.username))
+      .catch((err) => {
+        if (err instanceof ApiError && err.status === 401) setSession(null)
+        else setLoadError('Could not reach the server. Is it running? (npm run dev)')
+      })
+  }, [])
+
+  if (loadError) return <div className="center-msg">{loadError}</div>
+  if (session === 'loading') return <div className="center-msg">Loading…</div>
+  if (!session) return <AuthScreen onAuthed={loadUser} />
+
+  return (
+    <Planner
+      key={session.username}
+      username={session.username}
+      initial={session.progress}
+      onLogout={async () => { await api.logout().catch(() => {}); setSession(null) }}
+      onSessionExpired={() => setSession(null)}
+    />
+  )
+}
+
+type SaveState = 'saved' | 'saving' | 'error'
+
+interface PlannerProps {
+  username: string
+  initial: Progress
+  onLogout: () => void
+  onSessionExpired: () => void
+}
+
+function Planner({ username, initial, onLogout, onSessionExpired }: PlannerProps) {
+  const [startDate, setStartDate] = useState(initial.startDate ?? DEFAULT_START)
+  const [done, setDone] = useState<Record<number, boolean>>(initial.done ?? {})
+  const [watched, setWatched] = useState<Record<string, boolean>>(initial.watched ?? {})
+  const [notes, setNotes] = useState<Record<number, string>>(initial.notes ?? {})
   const [filter, setFilter] = useState<TaskType | 'All'>('All')
+  const [saveState, setSaveState] = useState<SaveState>('saved')
+  const [legacy, setLegacy] = useState(() => readLegacyProgress())
+
+  // Save to the server shortly after any change (debounced), and once more if the tab closes mid-save.
+  const current: Progress = { startDate, done, watched, notes }
+  const pending = useRef<Progress | null>(null)
+  const firstRender = useRef(true)
+  useEffect(() => {
+    if (firstRender.current) { firstRender.current = false; return }
+    pending.current = current
+    setSaveState('saving')
+    const t = setTimeout(async () => {
+      const snapshot = pending.current
+      if (!snapshot) return
+      try {
+        await api.saveProgress(snapshot)
+        if (pending.current === snapshot) { pending.current = null; setSaveState('saved') }
+      } catch (err) {
+        if (err instanceof ApiError && err.status === 401) onSessionExpired()
+        else setSaveState('error')
+      }
+    }, 600)
+    return () => clearTimeout(t)
+  }, [startDate, done, watched, notes]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => {
+    const flush = () => { if (pending.current) api.saveProgress(pending.current, true).catch(() => {}) }
+    window.addEventListener('pagehide', flush)
+    return () => window.removeEventListener('pagehide', flush)
+  }, [])
+
+  const importLegacy = () => {
+    if (!legacy) return
+    setDone((p) => ({ ...legacy.done, ...p }))
+    setWatched((p) => ({ ...legacy.watched, ...p }))
+    setNotes((p) => ({ ...legacy.notes, ...p }))
+    if (legacy.startDate) setStartDate(legacy.startDate)
+    clearLegacyProgress()
+    setLegacy(null)
+  }
+  const dismissLegacy = () => { clearLegacyProgress(); setLegacy(null) }
 
   const todayIdx = dayIndexForToday(startDate)
   const todayWeek = DAYS.find((d) => d.day === todayIdx)?.week
@@ -42,7 +134,7 @@ export default function App() {
   }
 
   const resetAll = () => {
-    if (confirm('Reset all progress, watched videos and notes?')) {
+    if (confirm('Reset all your progress, watched videos and notes? This cannot be undone.')) {
       setDone({}); setWatched({}); setNotes({})
     }
   }
@@ -84,6 +176,16 @@ export default function App() {
         ))}
 
         <div className="side-foot">
+          <div className="user-box">
+            <div className="avatar">{username.slice(0, 1).toUpperCase()}</div>
+            <div className="user-info">
+              <div className="user-name">{username}</div>
+              <div className={`save-state ${saveState}`}>
+                {saveState === 'saved' ? 'All progress saved' : saveState === 'saving' ? 'Saving…' : 'Not saved — retrying on next change'}
+              </div>
+            </div>
+            <button className="link-btn" onClick={onLogout}>Log out</button>
+          </div>
           <label className="start-date">
             Start date
             <input type="date" value={startDate} onChange={(e) => e.target.value && setStartDate(e.target.value)} />
@@ -104,6 +206,16 @@ export default function App() {
             </div>
           </div>
         </header>
+
+        {legacy && (
+          <section className="legacy">
+            <span>This browser has progress saved from before accounts existed. Add it to <strong>{username}</strong>?</span>
+            <span className="legacy-actions">
+              <button className="primary" onClick={importLegacy}>Import it</button>
+              <button className="link-btn" onClick={dismissLegacy}>Discard</button>
+            </span>
+          </section>
+        )}
 
         {nextUp && (
           <section className="next-up">

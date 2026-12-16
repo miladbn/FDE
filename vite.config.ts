@@ -1,4 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-export default defineConfig({ plugins: [react()] })
+export default defineConfig({
+  plugins: [react()],
+  // In development the API server runs separately on port 3001.
+  server: { proxy: { '/api': 'http://127.0.0.1:3001' } },
+})
