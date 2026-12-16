@@ -11,7 +11,7 @@ RUN pnpm run build && pnpm prune --prod
 FROM node:24-alpine
 WORKDIR /app
 ENV NODE_ENV=production \
-    PORT=3001 \
+    PORT=8080 \
     DB_PATH=/data/app.db
 COPY --from=build /app/package.json ./
 COPY --from=build /app/node_modules ./node_modules
@@ -22,7 +22,7 @@ COPY --from=build /app/src/data/plan.json ./src/data/plan.json
 # (a Railway volume, or the named volume in docker-compose.yml). No VOLUME line: Railway rejects it.
 RUN mkdir -p /data && chown node:node /data
 USER node
-EXPOSE 3001
+EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s \
   CMD wget -qO- "http://127.0.0.1:${PORT}/api/health" > /dev/null || exit 1
 CMD ["node", "--import", "./server/instrument.ts", "server/index.ts"]
