@@ -1,0 +1,1472 @@
+{
+ "startDate": "2026-12-12",
+ "weeks": [
+  {
+   "week": 1,
+   "month": 1,
+   "title": "Backend basics (Node/TS)"
+  },
+  {
+   "week": 2,
+   "month": 1,
+   "title": "SQL & PostgreSQL"
+  },
+  {
+   "week": 3,
+   "month": 1,
+   "title": "Integrations & Docker"
+  },
+  {
+   "week": 4,
+   "month": 1,
+   "title": "Cloud, Python, ship Project 1"
+  },
+  {
+   "week": 5,
+   "month": 2,
+   "title": "LLM API fundamentals"
+  },
+  {
+   "week": 6,
+   "month": 2,
+   "title": "RAG"
+  },
+  {
+   "week": 7,
+   "month": 2,
+   "title": "Evals + Project 2 (KYC assistant)"
+  },
+  {
+   "week": 8,
+   "month": 2,
+   "title": "MCP & agents + Project 3"
+  },
+  {
+   "week": 9,
+   "month": 3,
+   "title": "Finish projects & case studies"
+  },
+  {
+   "week": 10,
+   "month": 3,
+   "title": "Customer skills & CV"
+  },
+  {
+   "week": 11,
+   "month": 3,
+   "title": "Start applying"
+  },
+  {
+   "week": 12,
+   "month": 3,
+   "title": "Interview practice"
+  },
+  {
+   "week": 13,
+   "month": 3,
+   "title": "Final prep & retro"
+  }
+ ],
+ "days": [
+  {
+   "day": 1,
+   "week": 1,
+   "task": "Set up a 'fde-journey' GitHub repo; Node 22 + TypeScript + Fastify hello-world API; write your 90-day goals in the README",
+   "hours": 2,
+   "type": "Build",
+   "resource": "Fastify docs: Getting Started",
+   "deliverable": "Repo + running API",
+   "videos": [
+    {
+     "id": "5G46l8GLaEE",
+     "title": "What is a Forward Deployed Engineer? FDEs Explained for Beginners!",
+     "channel": "The Data and AI Guy"
+    },
+    {
+     "id": "Lk-uVEVGxOA",
+     "title": "Fastify Crash Course | Node.js Framework",
+     "channel": "Traversy Media"
+    },
+    {
+     "id": "OT-JkqdhODU",
+     "title": "Fastify Setup Tutorial with Typescript",
+     "channel": "Awais Mirza"
+    }
+   ],
+   "search": "fastify typescript tutorial"
+  },
+  {
+   "day": 2,
+   "week": 1,
+   "task": "HTTP deep dive: methods, status codes, headers, CORS, idempotency. Build in-memory CRUD /customers endpoints",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "MDN: HTTP guide",
+   "deliverable": "CRUD API",
+   "videos": [
+    {
+     "id": "iYM2zFP3Zn0",
+     "title": "HTTP Crash Course & Exploration",
+     "channel": "Traversy Media"
+    }
+   ],
+   "search": "http methods status codes cors explained"
+  },
+  {
+   "day": 3,
+   "week": 1,
+   "task": "Add request validation with Zod, a central error handler and structured logging (pino)",
+   "hours": 2,
+   "type": "Build",
+   "resource": "Zod docs; Fastify logging docs",
+   "deliverable": "Validated endpoints",
+   "videos": [
+    {
+     "id": "O0OkcpfkflQ",
+     "title": "Zod Input Validation in Node.js (Beginner Tutorial)",
+     "channel": "Ben Swordfire"
+    }
+   ],
+   "search": "zod fastify validation pino logging"
+  },
+  {
+   "day": 4,
+   "week": 1,
+   "task": "Auth basics: sessions vs JWT, password hashing. Add JWT login to the API",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "OWASP Authentication Cheat Sheet",
+   "deliverable": "Protected routes",
+   "videos": [
+    {
+     "id": "tbD3Y5H8JoQ",
+     "title": "JWT vs. Session: Which is Better? (JWT Explained in 10 Minutes)",
+     "channel": "World of Trading"
+    },
+    {
+     "id": "uxFGOYqxx2g",
+     "title": "JWT & Cookies Authentication - Fastify with Typescript - Tutorial",
+     "channel": "TZCoding"
+    }
+   ],
+   "search": "jwt authentication node password hashing bcrypt"
+  },
+  {
+   "day": 5,
+   "week": 1,
+   "task": "Write backend tests with Vitest + Fastify inject (aim for 10 tests)",
+   "hours": 2,
+   "type": "Build",
+   "resource": "Vitest docs; Fastify testing guide",
+   "deliverable": "Test suite passing",
+   "videos": [
+    {
+     "id": "cM_AeQHzlGg",
+     "title": "Testing with Vitest FREE COURSE ⚡️",
+     "channel": "Mehul Mohan"
+    }
+   ],
+   "search": "vitest fastify inject testing"
+  },
+  {
+   "day": 6,
+   "week": 1,
+   "task": "Call a real third-party API (GitHub REST) with pagination and error handling; read DDIA ch.1",
+   "hours": 3,
+   "type": "Build",
+   "resource": "GitHub REST API docs; DDIA ch.1",
+   "deliverable": "Script that syncs GitHub repos",
+   "videos": [
+    {
+     "id": "LK6ka9gcCCo",
+     "title": "Designing Data-Intensive Applications — Chapt 1 Explained: Reliability, Scalability, Maintainability",
+     "channel": "cherry TheCoder"
+    }
+   ],
+   "search": "github rest api pagination node"
+  },
+  {
+   "day": 7,
+   "week": 1,
+   "task": "Weekly review: refactor, write README, list what was hard. Post a short LinkedIn note that you're moving into FDE / AI engineering",
+   "hours": 4,
+   "type": "Review",
+   "resource": null,
+   "deliverable": "README + LinkedIn post",
+   "videos": [],
+   "search": "how to write a good readme github"
+  },
+  {
+   "day": 8,
+   "week": 2,
+   "task": "Run PostgreSQL in Docker; SQLBolt lessons 1–6 (SELECT, WHERE, ORDER BY)",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "SQLBolt",
+   "deliverable": "Exercises done",
+   "videos": [
+    {
+     "id": "sUIfSLMuDDo",
+     "title": "Your First Docker Container: PostgreSQL with Docker Compose",
+     "channel": "Ben Swordfire"
+    },
+    {
+     "id": "l1X9_4NsnyI",
+     "title": "PostgreSQL Tutorial for Beginners - Full Course (1.5 Hours!)",
+     "channel": "Caleb Curry"
+    }
+   ],
+   "search": "sqlbolt sql basics select where"
+  },
+  {
+   "day": 9,
+   "week": 2,
+   "task": "SQLBolt lessons 7–12: JOINs, NULLs, aggregates, GROUP BY, HAVING",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "SQLBolt",
+   "deliverable": "Exercises done",
+   "videos": [
+    {
+     "id": "l1X9_4NsnyI",
+     "title": "PostgreSQL Tutorial for Beginners - Full Course (1.5 Hours!)",
+     "channel": "Caleb Curry"
+    }
+   ],
+   "search": "sql joins group by having tutorial"
+  },
+  {
+   "day": 10,
+   "week": 2,
+   "task": "Design a mini-fintech schema (users, wallets, transactions, kyc_status) with keys and constraints — your own domain",
+   "hours": 2,
+   "type": "Build",
+   "resource": "PostgreSQL docs: Constraints",
+   "deliverable": "schema.sql + ER diagram",
+   "videos": [],
+   "search": "database schema design primary foreign keys constraints"
+  },
+  {
+   "day": 11,
+   "week": 2,
+   "task": "Connect Fastify to Postgres with Drizzle ORM; write migrations and a seed script",
+   "hours": 2,
+   "type": "Build",
+   "resource": "Drizzle ORM docs",
+   "deliverable": "Migrations in repo",
+   "videos": [
+    {
+     "id": "hIYNOiZXQ7Y",
+     "title": "Learn Drizzle ORM in 13 mins (crash course)",
+     "channel": "Neon Postgres"
+    },
+    {
+     "id": "lmTlR0R8MQU",
+     "title": "Drizzle ORM Tutorial #6 Schema Migrations with Drizzle",
+     "channel": "Technical Rajni"
+    }
+   ],
+   "search": "drizzle orm postgres migrations"
+  },
+  {
+   "day": 12,
+   "week": 2,
+   "task": "Indexes + EXPLAIN ANALYZE: seed 100k transactions and make a slow query fast",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "Use The Index, Luke",
+   "deliverable": "Before/after timings",
+   "videos": [
+    {
+     "id": "aoBvHod1tEs",
+     "title": "What is EXPLAIN ANALYZE? Read any Postgres query plan",
+     "channel": "Elite Dev News"
+    },
+    {
+     "id": "YZSHpDn7GP4",
+     "title": "Lesson 3, PostgreSQL Indexes and B-Trees (and an introduction to EXPLAIN)",
+     "channel": "Tiger Data (creators of TimescaleDB)"
+    }
+   ],
+   "search": "postgres indexes explain analyze"
+  },
+  {
+   "day": 13,
+   "week": 2,
+   "task": "Transactions & isolation: implement an atomic wallet-to-wallet transfer; skim DDIA ch.7",
+   "hours": 3,
+   "type": "Build",
+   "resource": "DDIA ch.7; Postgres docs: Transaction Isolation",
+   "deliverable": "/transfer endpoint + tests",
+   "videos": [
+    {
+     "id": "4EajrPgJAk0",
+     "title": "[Backend #9] Understand isolation levels & read phenomena in MySQL & PostgreSQL via examples",
+     "channel": "TECH SCHOOL"
+    },
+    {
+     "id": "AiYvR8yBMaU",
+     "title": "Transactions, ACID, and Isolation levels. Designing Data-Intensive Apps chapter 7",
+     "channel": "Ben Dicken"
+    }
+   ],
+   "search": "postgres transactions isolation levels"
+  },
+  {
+   "day": 14,
+   "week": 2,
+   "task": "Window functions: 5 analytics queries (running balance, top users, monthly volume). Weekly review",
+   "hours": 4,
+   "type": "Practice",
+   "resource": "PostgreSQL docs: Window Functions",
+   "deliverable": "queries.sql",
+   "videos": [
+    {
+     "id": "o666k19mZwE",
+     "title": "SQL Window Functions Basics (Visually Explained) | PARTITION BY, ORDER BY, FRAME | #SQL Course 22",
+     "channel": "Data with Baraa"
+    }
+   ],
+   "search": "sql window functions running total"
+  },
+  {
+   "day": 15,
+   "week": 3,
+   "task": "Docker fundamentals: Dockerfile for the API, docker-compose with Postgres",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "Docker docs: Get started",
+   "deliverable": "docker-compose.yml",
+   "videos": [
+    {
+     "id": "QuIDLLtAq4M",
+     "title": "Node.js + PostgreSQL with Docker Compose | Step-by-Step Full-Stack App Setup Tutorial",
+     "channel": "codeonedigest"
+    }
+   ],
+   "search": "dockerfile node docker compose postgres"
+  },
+  {
+   "day": 16,
+   "week": 3,
+   "task": "OAuth 2.0 flows (auth code + PKCE, client credentials); add 'Login with GitHub'",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "oauth.com: OAuth 2.0 Simplified",
+   "deliverable": "Working OAuth login",
+   "videos": [
+    {
+     "id": "996OiexHze0",
+     "title": "OAuth 2.0 and OpenID Connect (in plain English)",
+     "channel": "OktaDev"
+    },
+    {
+     "id": "nzayiUAXMqc",
+     "title": "#PKCE explained - Proof Key for Code Exchange for #OAuth2 Authz Code Grant | Niko Köbler (@dasniko)",
+     "channel": "Niko Köbler - Expert for Keycloak IAM & SSO"
+    }
+   ],
+   "search": "oauth 2.0 pkce login with github"
+  },
+  {
+   "day": 17,
+   "week": 3,
+   "task": "Webhooks: receive events, verify signatures, use idempotency keys (Stripe test mode)",
+   "hours": 2,
+   "type": "Build",
+   "resource": "Stripe docs: Webhooks",
+   "deliverable": "Webhook handler",
+   "videos": [
+    {
+     "id": "Plnw613dB9s",
+     "title": "Stripe Webhook Event Handler |  Next.js 13.4 appDir | Signature Verification",
+     "channel": "SRB Tech"
+    }
+   ],
+   "search": "stripe webhooks signature idempotency"
+  },
+  {
+   "day": 18,
+   "week": 3,
+   "task": "Retries with backoff, rate limits, background jobs with BullMQ + Redis",
+   "hours": 2,
+   "type": "Build",
+   "resource": "BullMQ docs",
+   "deliverable": "Job queue",
+   "videos": [
+    {
+     "id": "90WGktxfNUw",
+     "title": "BullMQ Tutorial in Node.js: Step-by-Step with Redis & Docker | Real Project & Microservice Usage",
+     "channel": "Code Architecture"
+    }
+   ],
+   "search": "bullmq redis retries backoff"
+  },
+  {
+   "day": 19,
+   "week": 3,
+   "task": "Draw the architecture of a data-sync service (sources → queue → DB → UI); skim DDIA ch.11 concepts",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "DDIA ch.11; Excalidraw",
+   "deliverable": "Architecture diagram",
+   "videos": [
+    {
+     "id": "J6CBdSCB_fY",
+     "title": "Message Queues | Producer Consumer Model | System Design Tutorials | Part 11 | 2020",
+     "channel": "sudoCODE"
+    }
+   ],
+   "search": "designing data intensive applications chapter 11 stream processing"
+  },
+  {
+   "day": 20,
+   "week": 3,
+   "task": "Project 1 start – 'Customer Data Sync': pull data from 2 APIs (GitHub + HubSpot free CRM, or a mock) into Postgres on a schedule",
+   "hours": 3,
+   "type": "Build",
+   "resource": "HubSpot developer docs",
+   "deliverable": "P1 skeleton",
+   "videos": [],
+   "search": "hubspot api node integration"
+  },
+  {
+   "day": 21,
+   "week": 3,
+   "task": "P1: error handling, logging, a Next.js status page showing last sync and failures. Weekly review",
+   "hours": 4,
+   "type": "Build",
+   "resource": null,
+   "deliverable": "P1 working locally",
+   "videos": [],
+   "search": "next.js dashboard tutorial"
+  },
+  {
+   "day": 22,
+   "week": 4,
+   "task": "AWS basics: IAM, EC2 vs ECS vs Lambda, RDS; set a billing alarm",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "AWS Skill Builder: Cloud Practitioner Essentials",
+   "deliverable": "Notes",
+   "videos": [
+    {
+     "id": "roi905rA8Zw",
+     "title": "Pass AWS Cloud Practitioner in 100 Minutes (Full Course CLF-C02)",
+     "channel": "Cram Exam"
+    }
+   ],
+   "search": "aws iam ec2 ecs lambda rds explained"
+  },
+  {
+   "day": 23,
+   "week": 4,
+   "task": "Deploy P1 (AWS Lightsail/ECS, or Fly.io/Railway) with secrets in env vars",
+   "hours": 2,
+   "type": "Build",
+   "resource": "Provider deploy docs",
+   "deliverable": "P1 live URL",
+   "videos": [
+    {
+     "id": "1dFto3Um4y8",
+     "title": "Deploying your Node js (with Postgres DB) Application on Railway.",
+     "channel": "The Cloud Guy"
+    }
+   ],
+   "search": "deploy node app aws ecs or railway"
+  },
+  {
+   "day": 24,
+   "week": 4,
+   "task": "CI/CD with GitHub Actions: test → build → deploy on push",
+   "hours": 2,
+   "type": "Build",
+   "resource": "GitHub Actions docs",
+   "deliverable": "Green pipeline",
+   "videos": [
+    {
+     "id": "R8_veQiYBjI",
+     "title": "GitHub Actions Tutorial - Basic Concepts and CI/CD Pipeline with Docker",
+     "channel": "TechWorld with Nana"
+    }
+   ],
+   "search": "github actions ci cd node"
+  },
+  {
+   "day": 25,
+   "week": 4,
+   "task": "Python crash course: syntax, venv, requests, pydantic; rewrite one small script in Python",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "Official Python Tutorial",
+   "deliverable": "python/ folder",
+   "videos": [
+    {
+     "id": "rfscVS0vtbw",
+     "title": "Learn Python - Full Course for Beginners [Tutorial]",
+     "channel": "freeCodeCamp.org"
+    }
+   ],
+   "search": "python crash course pydantic requests venv"
+  },
+  {
+   "day": 26,
+   "week": 4,
+   "task": "pandas basics: load and clean a messy 'customer data' CSV",
+   "hours": 2,
+   "type": "Practice",
+   "resource": "10 minutes to pandas",
+   "deliverable": "Cleaning notebook",
+   "videos": [
+    {
+     "id": "iaZQF8SLHJs",
+     "title": "Real World Data Cleaning in Python Pandas (Step By Step)",
+     "channel": "Ryan & Matt Data Science"
+    }
+   ],
+   "search": "pandas data cleaning csv"
+  },
+  {
+   "day": 27,
+   "week": 4,
+   "task": "Observability: health checks, structured logs, Sentry; write a 1-page runbook for P1",
+   "hours": 3,
+   "type": "Build",
+   "resource": "Sentry docs",
+   "deliverable": "RUNBOOK.md",
+   "videos": [
+    {
+     "id": "DzhVEK65eYg",
+     "title": "Sentry 101: Error Monitoring For Backend Applications",
+     "channel": "Sentry"
+    }
+   ],
+   "search": "node health check structured logging sentry"
+  },
+  {
+   "day": 28,
+   "week": 4,
+   "task": "Ship P1: README, architecture diagram, 2-min demo video. Month-1 review: rate yourself on backend / SQL / deploy",
+   "hours": 4,
+   "type": "Review",
+   "resource": "Loom",
+   "deliverable": "P1 published",
+   "videos": [],
+   "search": "loom demo video software project"
+  },
+  {
+   "day": 29,
+   "week": 5,
+   "task": "Read 'Building effective agents'; get an API key; first Messages API call in TypeScript",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "Anthropic: Building effective agents; docs.claude.com",
+   "deliverable": "First call working",
+   "videos": [
+    {
+     "id": "D7_ipDqhtwk",
+     "title": "How We Build Effective Agents: Barry Zhang, Anthropic",
+     "channel": "AI Engineer"
+    },
+    {
+     "id": "g9Ih_77rpxA",
+     "title": "Claude API Setup: Console, API Key & First Call in 9 Minutes | Anthropic Tutorial",
+     "channel": "Daily Data Nudge"
+    }
+   ],
+   "search": "anthropic claude api typescript first call"
+  },
+  {
+   "day": 30,
+   "week": 5,
+   "task": "Prompting: system prompts, examples, XML tags, temperature; keep a small prompt test file",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "Anthropic prompt engineering docs",
+   "deliverable": "prompts.md",
+   "videos": [
+    {
+     "id": "ysPbXH0LpIE",
+     "title": "Prompting 101 | Code w/ Claude",
+     "channel": "Anthropic"
+    }
+   ],
+   "search": "anthropic prompt engineering xml tags"
+  },
+  {
+   "day": 31,
+   "week": 5,
+   "task": "Structured outputs: get JSON back reliably, validate with Zod, retry on failure",
+   "hours": 2,
+   "type": "Build",
+   "resource": "docs.claude.com: structured outputs",
+   "deliverable": "Extractor function",
+   "videos": [
+    {
+     "id": "kZ8dgN0s7kU",
+     "title": "Structured Output with Claude Explained: Tool Use & JSON Schemas Made Simple (Whiteboard)",
+     "channel": "theAI Dev "
+    }
+   ],
+   "search": "claude structured outputs json zod"
+  },
+  {
+   "day": 32,
+   "week": 5,
+   "task": "Tool use: give the model a tool that queries your wallet DB (read-only)",
+   "hours": 2,
+   "type": "Build",
+   "resource": "docs.claude.com: tool use",
+   "deliverable": "Tool-calling demo",
+   "videos": [
+    {
+     "id": "VNB51OsiTVk",
+     "title": "Claude Tool Use Tutorial: Function Calling with JavaScript & the Anthropic API",
+     "channel": "Leon van Zyl"
+    }
+   ],
+   "search": "claude tool use function calling"
+  },
+  {
+   "day": 33,
+   "week": 5,
+   "task": "Stream answers into a React chat UI (Vercel AI SDK or raw SSE)",
+   "hours": 2,
+   "type": "Build",
+   "resource": "Vercel AI SDK docs",
+   "deliverable": "Chat UI",
+   "videos": [
+    {
+     "id": "gkgo5ZAv1CY",
+     "title": "Vercel AI SDK Tutorial: Build a Streaming Agent in Next.js",
+     "channel": "Works On First Try"
+    }
+   ],
+   "search": "vercel ai sdk streaming chat react"
+  },
+  {
+   "day": 34,
+   "week": 5,
+   "task": "Read AI Engineering ch.1–2: tokens, cost, latency, choosing models",
+   "hours": 3,
+   "type": "Learn",
+   "resource": "Chip Huyen – AI Engineering",
+   "deliverable": "Notes + cost calculator",
+   "videos": [
+    {
+     "id": "zjkBMFhNj_g",
+     "title": "[1hr Talk] Intro to Large Language Models",
+     "channel": "Andrej Karpathy"
+    }
+   ],
+   "search": "llm tokens latency cost explained"
+  },
+  {
+   "day": 35,
+   "week": 5,
+   "task": "Mini build 'Ask your transactions': natural language → safe read-only SQL with guardrails. Weekly review + post",
+   "hours": 4,
+   "type": "Build",
+   "resource": null,
+   "deliverable": "Demo + LinkedIn post",
+   "videos": [],
+   "search": "text to sql llm guardrails"
+  },
+  {
+   "day": 36,
+   "week": 6,
+   "task": "Embeddings: what they are and how to compare them; set up pgvector in your Postgres",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "pgvector README",
+   "deliverable": "Vector table",
+   "videos": [
+    {
+     "id": "m21gCRfgtyk",
+     "title": "Vector Databases Explained: Embeddings, Similarity Search, pgvector",
+     "channel": "Modern Code Academy"
+    },
+    {
+     "id": "bJUakEQYqxI",
+     "title": "pgvector Tutorial: Vector Search in Postgres from Scratch",
+     "channel": "Tacnode"
+    }
+   ],
+   "search": "pgvector embeddings postgres"
+  },
+  {
+   "day": 37,
+   "week": 6,
+   "task": "Chunking strategies; ingest a document set (e.g., public AML/KYC guidance PDFs)",
+   "hours": 2,
+   "type": "Build",
+   "resource": "AI Engineering ch.6",
+   "deliverable": "Ingestion script",
+   "videos": [
+    {
+     "id": "XvWDbuIug_0",
+     "title": "RAG Tutorial Part 4 |Chunking and Chunking Strategies in RAG  | How Chunking works in RAG",
+     "channel": "Coders Branch"
+    }
+   ],
+   "search": "rag chunking strategies"
+  },
+  {
+   "day": 38,
+   "week": 6,
+   "task": "Retrieval: vector search, hybrid search (full-text + vector), metadata filters",
+   "hours": 2,
+   "type": "Build",
+   "resource": "PostgreSQL docs: Full Text Search",
+   "deliverable": "Search endpoint",
+   "videos": [
+    {
+     "id": "cWnK-x62p_4",
+     "title": "Hybrid Search Explained: BM25 + Vector Search + RRF | RAG Full Course #11",
+     "channel": "Skills Pragati"
+    }
+   ],
+   "search": "hybrid search postgres full text vector"
+  },
+  {
+   "day": 39,
+   "week": 6,
+   "task": "Answer generation with citations; show sources in the UI",
+   "hours": 2,
+   "type": "Build",
+   "resource": "docs.claude.com: citations",
+   "deliverable": "Q&A with sources",
+   "videos": [
+    {
+     "id": "sVcwVQRHIc8",
+     "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+     "channel": "freeCodeCamp.org"
+    }
+   ],
+   "search": "rag citations sources llm"
+  },
+  {
+   "day": 40,
+   "week": 6,
+   "task": "Improve quality: reranking, query rewriting; compare 10 questions before/after",
+   "hours": 2,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "Comparison table",
+   "videos": [
+    {
+     "id": "tA85v3aGBIU",
+     "title": "RAG Reranking Explained: Bi-Encoder vs Cross-Encoder (with benchmarking code)",
+     "channel": "Abid Saudagar"
+    }
+   ],
+   "search": "rag reranking query rewriting"
+  },
+  {
+   "day": 41,
+   "week": 6,
+   "task": "Read AI Engineering ch.6 (RAG & agents); write the top 5 failure modes you saw",
+   "hours": 3,
+   "type": "Learn",
+   "resource": "Chip Huyen – AI Engineering ch.6",
+   "deliverable": "failure-modes.md",
+   "videos": [],
+   "search": "rag failure modes"
+  },
+  {
+   "day": 42,
+   "week": 6,
+   "task": "Polish and deploy the RAG demo. Weekly review",
+   "hours": 4,
+   "type": "Build",
+   "resource": null,
+   "deliverable": "RAG demo live",
+   "videos": [],
+   "search": "deploy rag app"
+  },
+  {
+   "day": 43,
+   "week": 7,
+   "task": "Read 'Your AI Product Needs Evals'; design an eval plan (metrics, test cases, pass bar)",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "Hamel Husain's blog",
+   "deliverable": "eval-plan.md",
+   "videos": [
+    {
+     "id": "GL0XhAj5LPE",
+     "title": "LLM Evals: Common Mistakes",
+     "channel": "Hamel Husain"
+    },
+    {
+     "id": "PgzOBNse2EA",
+     "title": "Evals, error analysis, and better prompts: A systematic approach to improving your AI products",
+     "channel": "How I AI"
+    }
+   ],
+   "search": "llm evals hamel husain"
+  },
+  {
+   "day": 44,
+   "week": 7,
+   "task": "Project 2 start – KYC assistant: write a 1-page customer brief as if for a real fintech (problem, users, success metric)",
+   "hours": 2,
+   "type": "Build",
+   "resource": null,
+   "deliverable": "brief.md",
+   "videos": [],
+   "search": "product brief one pager"
+  },
+  {
+   "day": 45,
+   "week": 7,
+   "task": "Document intake: upload ID / proof of address (synthetic samples only), extract fields with vision + structured output",
+   "hours": 2,
+   "type": "Build",
+   "resource": "docs.claude.com: vision",
+   "deliverable": "Extraction working",
+   "videos": [],
+   "search": "claude vision document extraction"
+  },
+  {
+   "day": 46,
+   "week": 7,
+   "task": "Risk checks: rules + LLM for mismatches; explain each decision; send unclear cases to a human-review queue",
+   "hours": 2,
+   "type": "Build",
+   "resource": null,
+   "deliverable": "Decision engine",
+   "videos": [],
+   "search": "kyc risk rules human in the loop llm"
+  },
+  {
+   "day": 47,
+   "week": 7,
+   "task": "Build an eval set of 30–50 synthetic cases with expected results; measure accuracy",
+   "hours": 2,
+   "type": "Build",
+   "resource": "promptfoo docs",
+   "deliverable": "Baseline score",
+   "videos": [
+    {
+     "id": "7Z6_7XkXwj0",
+     "title": "Start with PromptFoo in under 10 min.",
+     "channel": "Jason Koo"
+    },
+    {
+     "id": "pcFKF2CpVvo",
+     "title": "Using Promptfoo + CSVs to eval models",
+     "channel": "Jason Koo"
+    }
+   ],
+   "search": "promptfoo eval tutorial"
+  },
+  {
+   "day": 48,
+   "week": 7,
+   "task": "Iterate prompts and logic to raise the score; record before/after numbers",
+   "hours": 3,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "Improved score",
+   "videos": [],
+   "search": "prompt iteration evals error analysis"
+  },
+  {
+   "day": 49,
+   "week": 7,
+   "task": "Reviewer dashboard in React — your strength, make it look great. Weekly review",
+   "hours": 4,
+   "type": "Build",
+   "resource": null,
+   "deliverable": "P2 v1",
+   "videos": [],
+   "search": "react admin dashboard design"
+  },
+  {
+   "day": 50,
+   "week": 8,
+   "task": "MCP concepts: servers, tools, resources; run an existing MCP server with a client (Claude Desktop / Claude Code)",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "modelcontextprotocol.io",
+   "deliverable": "Working setup",
+   "videos": [
+    {
+     "id": "cGuyrANVi4A",
+     "title": "How Model Context Protocol (MCP) actually works",
+     "channel": "Google Cloud Tech"
+    },
+    {
+     "id": "BYR7Q1TBPDg",
+     "title": "MCP in 30 Minutes | Model Context Protocol Explained (Animated, 26 Quizzes)",
+     "channel": "Shriram Vasudevan"
+    }
+   ],
+   "search": "model context protocol explained"
+  },
+  {
+   "day": 51,
+   "week": 8,
+   "task": "Build your own MCP server in TypeScript exposing read-only Postgres tools",
+   "hours": 2,
+   "type": "Build",
+   "resource": "MCP TypeScript SDK",
+   "deliverable": "MCP server repo",
+   "videos": [
+    {
+     "id": "5wnUzSlqCuY",
+     "title": "Build an MCP Server in TypeScript with the New v2 SDK (Claude Code Ready)",
+     "channel": "Agent Craft"
+    },
+    {
+     "id": "kXuRJXEzrE0",
+     "title": "Build a Real-world MCP Server with One TypeScript File | Full Tutorial",
+     "channel": "Nader Dabit"
+    }
+   ],
+   "search": "build mcp server typescript"
+  },
+  {
+   "day": 52,
+   "week": 8,
+   "task": "Agent patterns: tool loop, max steps, guardrails, human approval for risky actions",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "Anthropic: Building effective agents (re-read)",
+   "deliverable": "Notes",
+   "videos": [
+    {
+     "id": "ooctxsWs19w",
+     "title": "Building Effective Agents Explained: Workflows vs Agents (Anthropic)",
+     "channel": "NeoTridhi"
+    }
+   ],
+   "search": "ai agent patterns guardrails human approval"
+  },
+  {
+   "day": 53,
+   "week": 8,
+   "task": "Project 3 start – 'AI on Acme's data': fake company (Postgres + docs + support tickets); list 5 questions the 'customer' wants answered",
+   "hours": 2,
+   "type": "Build",
+   "resource": null,
+   "deliverable": "P3 scope",
+   "videos": [],
+   "search": "ai agent company data demo"
+  },
+  {
+   "day": 54,
+   "week": 8,
+   "task": "Connect sources: Postgres via your MCP server, docs via RAG, tickets via API",
+   "hours": 2,
+   "type": "Build",
+   "resource": null,
+   "deliverable": "Sources connected",
+   "videos": [],
+   "search": "mcp rag agent multiple data sources"
+  },
+  {
+   "day": 55,
+   "week": 8,
+   "task": "Agent answers the 5 questions; add role-based data access",
+   "hours": 3,
+   "type": "Build",
+   "resource": null,
+   "deliverable": "P3 working",
+   "videos": [],
+   "search": "role based access control llm agent"
+  },
+  {
+   "day": 56,
+   "week": 8,
+   "task": "Evals for P3. Month-2 review: what can you now build alone?",
+   "hours": 4,
+   "type": "Review",
+   "resource": null,
+   "deliverable": "P3 scores + review",
+   "videos": [],
+   "search": "evaluate ai agents"
+  },
+  {
+   "day": 57,
+   "week": 9,
+   "task": "P3 front-end polish and deploy",
+   "hours": 2,
+   "type": "Build",
+   "resource": null,
+   "deliverable": "P3 live",
+   "videos": [],
+   "search": "deploy next.js app vercel"
+  },
+  {
+   "day": 58,
+   "week": 9,
+   "task": "Security pass on P2 & P3: prompt injection, PII handling, secrets, logging",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "OWASP Top 10 for LLM Applications",
+   "deliverable": "security-notes.md",
+   "videos": [
+    {
+     "id": "7AuVarlhOtM",
+     "title": "Secure Your AI in 16 Minutes: OWASP Top 10 for LLM Apps (2025)",
+     "channel": "SecureTechIn"
+    },
+    {
+     "id": "i_k_06T5zRA",
+     "title": "OWASP LLM01: Prompt Injection Explained + Hands-On Hack (LLMGoat)",
+     "channel": "Raghu The Security Expert"
+    }
+   ],
+   "search": "owasp top 10 llm prompt injection"
+  },
+  {
+   "day": 59,
+   "week": 9,
+   "task": "Case study P1: problem → approach → result → trade-offs (1 page)",
+   "hours": 2,
+   "type": "Career",
+   "resource": null,
+   "deliverable": "Case study 1",
+   "videos": [],
+   "search": "software engineering case study portfolio"
+  },
+  {
+   "day": 60,
+   "week": 9,
+   "task": "Case study P2, with eval numbers",
+   "hours": 2,
+   "type": "Career",
+   "resource": null,
+   "deliverable": "Case study 2",
+   "videos": [],
+   "search": "how to write a technical case study"
+  },
+  {
+   "day": 61,
+   "week": 9,
+   "task": "Case study P3",
+   "hours": 2,
+   "type": "Career",
+   "resource": null,
+   "deliverable": "Case study 3",
+   "videos": [],
+   "search": "portfolio case study developer"
+  },
+  {
+   "day": 62,
+   "week": 9,
+   "task": "Record 3-minute demo videos for P2 and P3, explained as if to a customer",
+   "hours": 3,
+   "type": "Practice",
+   "resource": "Loom",
+   "deliverable": "2 videos",
+   "videos": [
+    {
+     "id": "IhsISAkeE_8",
+     "title": "5 Tips: Creating Better Product Demos | Salesforce on Salesforce",
+     "channel": "Salesforce"
+    }
+   ],
+   "search": "technical demo video tips"
+  },
+  {
+   "day": 63,
+   "week": 9,
+   "task": "Portfolio page (Next.js): projects, case studies, videos. Weekly review",
+   "hours": 4,
+   "type": "Career",
+   "resource": null,
+   "deliverable": "Portfolio live",
+   "videos": [
+    {
+     "id": "IiLoz0xO3hY",
+     "title": "Build & Deploy a Professional Portfolio Website with Next.js 16, Tailwind CSS & TypeScript",
+     "channel": "WebDev Warriors"
+    }
+   ],
+   "search": "next.js portfolio website"
+  },
+  {
+   "day": 64,
+   "week": 10,
+   "task": "Read The Mom Test ch.1–4",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "The Mom Test (Rob Fitzpatrick)",
+   "deliverable": "Notes",
+   "videos": [
+    {
+     "id": "Az-KSGBECH8",
+     "title": "The Mom Test with Rob Fitzpatrick",
+     "channel": "Brian Rhea"
+    }
+   ],
+   "search": "the mom test customer interviews"
+  },
+  {
+   "day": 65,
+   "week": 10,
+   "task": "Finish The Mom Test; write a bank of 20 discovery questions",
+   "hours": 2,
+   "type": "Learn",
+   "resource": "The Mom Test",
+   "deliverable": "questions.md",
+   "videos": [
+    {
+     "id": "OBac5a8rDbY",
+     "title": "#16 How to do customer interviews?| Rob Fitzpatrick, author of \"The Mom Test\"",
+     "channel": "Bootstrapped Stories"
+    }
+   ],
+   "search": "customer discovery questions"
+  },
+  {
+   "day": 66,
+   "week": 10,
+   "task": "Mock discovery call #1: a friend plays a fintech customer; record and review",
+   "hours": 2,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "Recording + 3 lessons",
+   "videos": [
+    {
+     "id": "ZUetmMLwDLo",
+     "title": "13 Questions To Ask On Your Next Discovery Call",
+     "channel": "Sell Better"
+    }
+   ],
+   "search": "discovery call roleplay"
+  },
+  {
+   "day": 67,
+   "week": 10,
+   "task": "Rewrite CV for FDE: new headline, customer-impact bullets first, Projects section",
+   "hours": 2,
+   "type": "Career",
+   "resource": null,
+   "deliverable": "CV v2",
+   "videos": [
+    {
+     "id": "5gLVxMKeSGM",
+     "title": "How to Write a Winning Tech Resume | Resume Tips from a Software Engineer & Career Coach",
+     "channel": "Anthony D. Mays"
+    }
+   ],
+   "search": "software engineer resume tips"
+  },
+  {
+   "day": 68,
+   "week": 10,
+   "task": "Update LinkedIn headline / About and GitHub profile README",
+   "hours": 2,
+   "type": "Career",
+   "resource": null,
+   "deliverable": "Profiles updated",
+   "videos": [
+    {
+     "id": "5qe0Ij0p2JI",
+     "title": "How to Make Your LinkedIn Profile Stand Out to Get Software Developer Job Interviews | Arc.dev",
+     "channel": "Arc | Your remote job matchmaker"
+    }
+   ],
+   "search": "linkedin profile tips software engineer"
+  },
+  {
+   "day": 69,
+   "week": 10,
+   "task": "Decomposition practice: solve 2 open problems out loud (e.g., 'a bank wants faster KYC', 'a delivery app has late orders')",
+   "hours": 3,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "2 written solutions",
+   "videos": [],
+   "search": "problem decomposition interview"
+  },
+  {
+   "day": 70,
+   "week": 10,
+   "task": "Target list: 30 companies hiring FDE / solutions / AI deployment engineers with visa sponsorship (Europe, Australia, remote). Weekly review",
+   "hours": 4,
+   "type": "Career",
+   "resource": "LinkedIn Jobs; company career pages",
+   "deliverable": "Target list",
+   "videos": [
+    {
+     "id": "UiO735D6Z4E",
+     "title": "What is a Forward Deployed Engineer (FDE)? Complete Skills & Technical Roadmap",
+     "channel": "santosh dataclass"
+    }
+   ],
+   "search": "forward deployed engineer jobs"
+  },
+  {
+   "day": 71,
+   "week": 11,
+   "task": "Apply to 5 roles with a tailored CV + a 3-line note linking a relevant project",
+   "hours": 2,
+   "type": "Career",
+   "resource": "Target list",
+   "deliverable": "5 applications",
+   "videos": [
+    {
+     "id": "EuomPSCJf5k",
+     "title": "The truth about forward deployed engineers",
+     "channel": "Accenture"
+    }
+   ],
+   "search": "how to apply for software jobs cover note"
+  },
+  {
+   "day": 72,
+   "week": 11,
+   "task": "Write a scoping doc for a fictional customer: goals, scope, timeline, risks, what you'd push back on",
+   "hours": 2,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "scoping-doc.md",
+   "videos": [],
+   "search": "project scoping document"
+  },
+  {
+   "day": 73,
+   "week": 11,
+   "task": "Apply to 5 roles; message 3 working FDEs for a 15-minute chat",
+   "hours": 2,
+   "type": "Career",
+   "resource": "LinkedIn",
+   "deliverable": "5 apps + 3 messages",
+   "videos": [],
+   "search": "linkedin cold message informational interview"
+  },
+  {
+   "day": 74,
+   "week": 11,
+   "task": "Integration design practice: 'connect our AI product to a customer's SSO + data warehouse' — draw and explain",
+   "hours": 2,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "Diagram + notes",
+   "videos": [
+    {
+     "id": "FkLAEAcQXcc",
+     "title": "How to Answer Any System Design Interview (The Delivery Framework)",
+     "channel": "Hello Interview"
+    },
+    {
+     "id": "iUU4O1sWtJA",
+     "title": "Beginner System Design Interview: Design Bitly w/ a Ex-Meta Staff Engineer",
+     "channel": "Hello Interview"
+    }
+   ],
+   "search": "sso saml oidc data warehouse integration"
+  },
+  {
+   "day": 75,
+   "week": 11,
+   "task": "Mock discovery call #2: focus on scoping and pushing back politely",
+   "hours": 2,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "Recording",
+   "videos": [
+    {
+     "id": "Xitzgvyps0c",
+     "title": "The BEST Sales Discovery Questions No SALES ENGINEER Asks",
+     "channel": "Erika Poletti"
+    }
+   ],
+   "search": "discovery call pushback scoping"
+  },
+  {
+   "day": 76,
+   "week": 11,
+   "task": "Timed coding practice: 2 practical problems (API + data transform) in TypeScript and Python",
+   "hours": 3,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "Solutions",
+   "videos": [],
+   "search": "timed coding practice api data transform"
+  },
+  {
+   "day": 77,
+   "week": 11,
+   "task": "Apply to 5 roles; set up a funnel tracker (applied / replied / interview). Weekly review",
+   "hours": 4,
+   "type": "Career",
+   "resource": null,
+   "deliverable": "Funnel tracker",
+   "videos": [],
+   "search": "job search tracker"
+  },
+  {
+   "day": 78,
+   "week": 12,
+   "task": "Write 8 STAR stories from your CV (OSM migration, KYC flow, Swap, prod bugs, conflict, ambiguity, CEO collaboration, code standards)",
+   "hours": 2,
+   "type": "Career",
+   "resource": null,
+   "deliverable": "stories.md",
+   "videos": [
+    {
+     "id": "EqFZZGiI0TA",
+     "title": "STAR INTERVIEW QUESTIONS & ANSWERS! (The STAR METHOD for Behavioural Interview Questions) 100% PASS!",
+     "channel": "CareerVidz"
+    }
+   ],
+   "search": "star method behavioral interview"
+  },
+  {
+   "day": 79,
+   "week": 12,
+   "task": "Timed take-home: build a small integration + AI feature in 4 hours",
+   "hours": 2,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "Take-home repo",
+   "videos": [],
+   "search": "take home coding assignment tips"
+  },
+  {
+   "day": 80,
+   "week": 12,
+   "task": "Apply to 5 roles; follow up on older ones",
+   "hours": 2,
+   "type": "Career",
+   "resource": null,
+   "deliverable": "5 applications",
+   "videos": [],
+   "search": "job application follow up email"
+  },
+  {
+   "day": 81,
+   "week": 12,
+   "task": "Debugging drill: break your deployed P1 on purpose and diagnose it from logs only",
+   "hours": 2,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "Postmortem note",
+   "videos": [],
+   "search": "debugging production from logs"
+  },
+  {
+   "day": 82,
+   "week": 12,
+   "task": "Mock decomposition interview with a peer; get honest feedback",
+   "hours": 2,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "Feedback notes",
+   "videos": [
+    {
+     "id": "Ail3ndeB6lY",
+     "title": "How to Ace your System Design Interview | A 6-step Framework",
+     "channel": "Coditioning: Tech, AI News & Career Intel"
+    }
+   ],
+   "search": "mock system design interview"
+  },
+  {
+   "day": 83,
+   "week": 12,
+   "task": "Study your top 2 target companies' products; build a tiny demo for each",
+   "hours": 3,
+   "type": "Build",
+   "resource": "Company docs",
+   "deliverable": "2 demos",
+   "videos": [],
+   "search": "build product demo for interview"
+  },
+  {
+   "day": 84,
+   "week": 12,
+   "task": "Apply to 5 roles (mention the demos). Weekly review",
+   "hours": 4,
+   "type": "Career",
+   "resource": null,
+   "deliverable": "5 applications",
+   "videos": [],
+   "search": "job applications strategy"
+  },
+  {
+   "day": 85,
+   "week": 13,
+   "task": "Explain RAG, agents and evals to a non-technical person in 2 minutes each; record yourself",
+   "hours": 2,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "Recordings",
+   "videos": [
+    {
+     "id": "AD-EmZ3v6-g",
+     "title": "This Is How Forward Deployed Engineering Is Actually Done",
+     "channel": "AI LABS"
+    }
+   ],
+   "search": "explain rag to non technical"
+  },
+  {
+   "day": 86,
+   "week": 13,
+   "task": "Relocation research for target countries (e.g., EU Blue Card, UK Skilled Worker, Australian skilled visas); set your salary ranges",
+   "hours": 2,
+   "type": "Career",
+   "resource": "Official government visa sites",
+   "deliverable": "Notes + numbers",
+   "videos": [],
+   "search": "eu blue card uk skilled worker visa software engineer"
+  },
+  {
+   "day": 87,
+   "week": 13,
+   "task": "Apply to 5 roles; follow-ups; schedule interviews",
+   "hours": 2,
+   "type": "Career",
+   "resource": null,
+   "deliverable": "5 applications",
+   "videos": [],
+   "search": "interview scheduling follow ups"
+  },
+  {
+   "day": 88,
+   "week": 13,
+   "task": "Full mock loop: coding + decomposition + behavioral with a peer",
+   "hours": 2,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "Feedback",
+   "videos": [
+    {
+     "id": "M9XEDkFhryQ",
+     "title": "System Design: What Interviewers Actually Want to See",
+     "channel": "Coding Elf"
+    }
+   ],
+   "search": "mock interview full loop software engineer"
+  },
+  {
+   "day": 89,
+   "week": 13,
+   "task": "Fix the weakest area from the mock; update projects / CV",
+   "hours": 2,
+   "type": "Practice",
+   "resource": null,
+   "deliverable": "Updates",
+   "videos": [],
+   "search": "interview feedback improvement"
+  },
+  {
+   "day": 90,
+   "week": 13,
+   "task": "90-day retrospective; write your next-30-day plan; LinkedIn post about the journey",
+   "hours": 3,
+   "type": "Review",
+   "resource": null,
+   "deliverable": "Retro + post",
+   "videos": [],
+   "search": "90 day retrospective plan"
+  }
+ ]
+}
